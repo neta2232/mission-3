@@ -1,0 +1,20 @@
+
+# Ignore node_modules
+node_modules/
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# Build
+dist/
+build/
+
+# Environment variables
+.env
+
+# OS-specific
+.DS_Store
+
+# VS Code settings
+.vscode/

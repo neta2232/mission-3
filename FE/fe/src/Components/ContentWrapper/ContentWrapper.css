@@ -1,0 +1,33 @@
+#content-wrapper-container {
+  width: 100%;
+  padding: 20px 40px;
+  background-color: #f0f4f8;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+#links-container {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+button.link {
+  padding: 12px 24px;
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.link:hover {
+  background-color: #005ea2;
+}
+
+button.link:active {
+  background-color: #004a8f;
+}
